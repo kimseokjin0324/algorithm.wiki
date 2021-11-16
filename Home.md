@@ -123,5 +123,20 @@ new 연산자가 생성하는 것은 배열 본체에 대한 참조, 참조하�
 배열의 구성 요솟수는 배열의 길이(length)라고도 한다.
 > 배열 변수 이름.length   //배열의 구성 요솟수
 
+#### 배열의 구성요소의 초깃값(default value)
+* byte-(byte)0
+* short-(short)0
+* int-0
+* long-0L
+* float-0.0f
+* double-0.0d
+* char-'\u0000'
+* boolean-false
+* 참조형-공백 참조 또는 null
+
+일반적으로 구성 요소의 자료형이 Type인 배열을 Type형 배열이라고 부른다.  
+#### 배열의 요솟값을 초기화하며 배열선언하기
+배열 본체는 배열 초기화(array initializer)를 사용하면 배열 본체의 생성과 동시에 각 요소의 초기화가 가능하다.
+
 
 
