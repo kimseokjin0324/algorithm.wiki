@@ -14,5 +14,10 @@
 
 특히 조건연산자(conditaional operator) `?:`는 자바에서 유일한 3항 연산자이다.  
 식 a?b:c는 a가 true면 b, false면 c를 반환 
-> a=(x>y)?x:y;  - x>y가 true인경우 x반환 false인 경우 y 반환
-> System.out.println((c==0)? "c는 0":"c는 0이아님");  - c==0이 true인경우 "c는 0"반환,false인경우 "c는 0이아님"반환
+> a=(x>y)?x:y;  - x>y가 true인경우 x반환 false인 경우 y 반환  
+> System.out.println((c==0)? "c는 0":"c는 0이아님");  - c==0이 true인경우 "c는 0"반환,false인경우 "c는 0이아님"반환  
+
+### 순서도의 기호
+문제에 대한 정의,분석,해법을 그림으로 표현하는 순서도(flowchart)의 대표적인 용어와 기호를 살펴봄  
+#### 프로그램 순서도
+프로그램 순서도(program flowchart)에 사용되는 기호
